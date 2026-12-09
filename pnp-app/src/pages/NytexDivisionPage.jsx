@@ -7,7 +7,7 @@ import CtaBannerSection from '../components/CtaBannerSection';
 import PresenceSection from '../components/PresenceSection';
 
 const storyPoints = [
-  { title: 'The Founder', text: 'Mr. Pawan Kumar Kaushik, a first generation entrepreneur, started his business in Taiwan in 1986 and built close ties with Nan Ya Plastics and the Formosa Group.' },
+  { title: 'The Founder', text: 'Mr. Pawan Kumar Kaushik, a first generation entrepreneur, started his business in Taiwan in 1986.' },
   { title: 'PNP in India', text: 'PNP started its operations in India in 2001 with filament yarn, and has since grown a diversified portfolio.' },
   { title: 'NYTEX', text: 'Established in 2018 as a greenfield project to manufacture world class nylon filament yarn, on Oerlikon Barmag spinning systems.' },
   { title: 'Today', text: 'NYTEX makes POY, FDY, HOY, DTY and ACY for ready made garments, lingerie, sportswear and swimwear.' },
@@ -63,7 +63,7 @@ export default function NytexDivisionPage({ onOpenEnquiry }) {
             <img src={`${IMG}/story-yarn-floor.webp`} alt="Worker checking rows of yarn spools on a factory floor" loading="lazy" className="w-full aspect-[16/10] object-cover" />
             <div className="bg-[#ed1c23] text-white px-6 py-5 lg:px-8 lg:py-6">
               <blockquote className="text-lg lg:text-xl font-medium tracking-tight leading-snug">
-                "I decided to do something in India for my Indian brothers. So I established a world-class nylon production plant in India."
+                "I decided to do something in India. So I established a world-class nylon production plant."
               </blockquote>
               <figcaption className="mt-2 text-sm">Mr. Pawan Kumar Kaushik, Founder</figcaption>
             </div>

@@ -30,7 +30,7 @@ export default function RetailBrandsPage({ onOpenEnquiry }) {
         <img src={`${IMG}/luggage-aisle.webp`} alt="Long aisle of branded trolley bags at BAGINNOV" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-black via-black/65 to-transparent" />
         <div className="relative w-full flex flex-col lg:flex-row items-center justify-center gap-5 lg:gap-8 text-center px-4 md:px-8 pb-10 lg:pb-12">
-          <h1 className="text-3xl xl:text-4xl font-medium tracking-tight max-lg:text-balance lg:whitespace-nowrap">70+ Top Brands Under One Roof</h1>
+          <h1 className="text-3xl xl:text-4xl font-medium tracking-tight max-lg:text-balance lg:whitespace-nowrap">70+ Brands in One Store</h1>
           <a href={CATALOGUE} download className="max-sm:w-full max-sm:max-w-xs px-7 py-3.5 bg-[#ed1c23] hover:bg-[#c9141a] text-white text-sm font-bold rounded-full flex items-center justify-center gap-2 whitespace-nowrap transition-colors">
             <Download className="w-4 h-4" /> Download Catalogue
           </a>

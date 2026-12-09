@@ -87,7 +87,7 @@ const firsts = [
 const values = [
   { icon: Scale, title: 'Integrity', text: 'Fair and transparent in business.', img: 'https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=75' },
   { icon: Star, title: 'Excellence', text: 'The highest standards, every time.', img: 'https://images.unsplash.com/photo-1746737198845-e1e74bea786e?auto=format&fit=crop&w=1200&q=75' },
-  { icon: Flag, title: 'Responsibility', text: 'Committed to India’s industrial growth.', img: 'https://images.unsplash.com/photo-1649587345666-0f4ad68aa723?auto=format&fit=crop&w=1200&q=75' },
+  { icon: Flag, title: 'Responsibility', text: 'Delivering products and satisfying our customers.', img: 'https://images.unsplash.com/photo-1649587345666-0f4ad68aa723?auto=format&fit=crop&w=1200&q=75' },
 ];
 
 const usps = [
@@ -374,7 +374,7 @@ export default function AboutPage({ onOpenEnquiry }) {
               <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false }} transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}>
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-medium tracking-tight text-[#ed1c23]">Leadership &amp; Vision</h2>
                 <p className="mt-4 sm:mt-6 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-                  A first-generation entrepreneur since 1978, based in Taiwan since 1986 and closely connected with <span className="font-semibold text-slate-900">Nan Ya Plastics</span> and the <span className="font-semibold text-slate-900">Formosa Group</span> — he built PNP on ethics, goodwill and innovation.
+                  A first-generation entrepreneur since 1978, based in Taiwan since 1986 — he built PNP on ethics, goodwill and innovation.
                 </p>
               </motion.div>
 

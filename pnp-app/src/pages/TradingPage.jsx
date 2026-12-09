@@ -25,7 +25,7 @@ export default function TradingPage({ onOpenEnquiry }) {
       {/* Brands */}
       <section id="brands" className="scroll-mt-24 py-12 lg:py-16">
         <div className="max-w-[1400px] mx-auto px-4 md:px-8">
-          <h2 className="text-center text-3xl lg:text-5xl font-medium tracking-tight">Own <span className="text-[#ed1c23]">Brands</span></h2>
+          <h2 className="text-center text-3xl lg:text-5xl font-medium tracking-tight">Our <span className="text-[#ed1c23]">Brands</span></h2>
 
           <ul className="mt-8 lg:mt-12 flex flex-wrap justify-center gap-4 lg:gap-5">
             {brands.map((b) => (
