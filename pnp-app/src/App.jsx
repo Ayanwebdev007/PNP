@@ -17,23 +17,44 @@ import TradingProductPage from './pages/TradingProductPage';
 import RetailPage from './pages/RetailPage';
 import RetailBrandsPage from './pages/RetailBrandsPage';
 import ApplicationsPage from './pages/ApplicationsPage';
-import CertificationsPage from './pages/CertificationsPage';
+import MediaPage from './pages/MediaPage';
 import DownloadsPage from './pages/DownloadsPage';
 import ContactPage from './pages/ContactPage';
 
 function ScrollToTop() {
-  const { pathname, hash } = useLocation();
+  // key changes on every click, so clicking the same section link twice scrolls again
+  const { pathname, hash, key } = useLocation();
 
   useEffect(() => {
     if (!hash) {
       window.scrollTo(0, 0);
-    } else {
-      const element = document.querySelector(hash);
-      if (element) {
-        element.scrollIntoView({ behavior: 'smooth' });
-      }
+      return;
     }
-  }, [pathname, hash]);
+    const element = document.getElementById(hash.slice(1));
+    if (!element) return;
+    element.scrollIntoView({ behavior: 'smooth' });
+
+    // Photos above the section load late and push it down: once the scroll
+    // settles, correct it. Stops as soon as the visitor scrolls themselves.
+    let lastY = -1;
+    const timer = setInterval(() => {
+      const settled = window.scrollY === lastY;
+      lastY = window.scrollY;
+      const offset = element.getBoundingClientRect().top - parseFloat(getComputedStyle(element).scrollMarginTop);
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      if (settled && Math.abs(offset) > 4 && !(atBottom && offset > 0)) element.scrollIntoView({ behavior: 'smooth' });
+    }, 200);
+    const stop = () => clearInterval(timer);
+    const timeout = setTimeout(stop, 5000);
+    const events = ['wheel', 'touchstart', 'keydown', 'mousedown'];
+    events.forEach((e) => window.addEventListener(e, stop, { passive: true }));
+
+    return () => {
+      stop();
+      clearTimeout(timeout);
+      events.forEach((e) => window.removeEventListener(e, stop));
+    };
+  }, [pathname, hash, key]);
 
   return null;
 }
@@ -114,9 +135,10 @@ export default function App() {
             <Route path="/retail/brands" element={<RetailBrandsPage onOpenEnquiry={handleOpenEnquiry} />} />
             <Route path="/application" element={<ApplicationsPage onOpenEnquiry={handleOpenEnquiry} />} />
             <Route path="/applications" element={<ApplicationsPage onOpenEnquiry={handleOpenEnquiry} />} />
-            <Route path="/certifications" element={<CertificationsPage onOpenEnquiry={handleOpenEnquiry} />} />
+            <Route path="/media" element={<MediaPage onOpenEnquiry={handleOpenEnquiry} />} />
+            <Route path="/certifications" element={<Navigate to="/media" replace />} />
             <Route path="/downloads" element={<DownloadsPage />} />
-            <Route path="/contact" element={<ContactPage onOpenEnquiry={handleOpenEnquiry} />} />
+            <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>

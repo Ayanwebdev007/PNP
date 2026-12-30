@@ -40,20 +40,6 @@ export const pdfCatalogues = [
   { title: "PNP Corporate Profile & Legacy", file: "/PNP diary 2019.pdf", category: "Corporate", size: "3.1 MB" }
 ];
 
-export const branchLocations = [
-  { name: "Mumbai Head Office (HQ)", address: "A 601–607, Mangal Aarambh, Kora Kendra, Near McDonald's, Borivali (W), Mumbai – 400 092", phone: "022 - 4014 0181 - 88", email: "sales@pnpind.com", isHQ: true },
-  { name: "Bhilad Manufacturing Plant", address: "NYTEX Division, GIDC Industrial Estate, Bhilad, Gujarat - 396105", phone: "+91 260 280 0111", email: "plant@nytex.in" },
-  { name: "Taipei Global Office", address: "Section 1, Dunhua South Rd, Songshan District, Taipei, Taiwan", phone: "+886 2 2700 8899", email: "taipei@pnpind.com" },
-  { name: "Delhi NCR Branch", address: "Mayapuri Industrial Area Phase II, New Delhi - 110064", phone: "+91 11 4500 1200", email: "delhi@pnpind.com" },
-  { name: "Surat Regional Office", address: "Ring Road Textile Market, Surat, Gujarat - 395002", phone: "+91 261 240 5500", email: "surat@pnpind.com" },
-  { name: "Bengaluru Branch", address: "Peenya Industrial Area, Bengaluru, Karnataka - 560058", phone: "+91 80 2839 0000", email: "blr@pnpind.com" },
-  { name: "Chennai Office", address: "Guindy Industrial Estate, Chennai, Tamil Nadu - 600032", phone: "+91 44 2250 1100", email: "chennai@pnpind.com" },
-  { name: "Kolkata Hub", address: "Strand Road, Burrabazar, Kolkata, West Bengal - 700007", phone: "+91 33 2230 4400", email: "kolkata@pnpind.com" },
-  { name: "Hyderabad Office", address: "Secunderabad Textile Market, Hyderabad - 500003", phone: "+91 40 2780 1100", email: "hyd@pnpind.com" },
-  { name: "Kanpur Center", address: "Transport Nagar, Kanpur, Uttar Pradesh - 208023", phone: "+91 512 250 8800", email: "kanpur@pnpind.com" },
-  { name: "Kochi Hub", address: "MG Road, Kochi, Kerala - 682016", phone: "+91 484 235 9900", email: "kochi@pnpind.com" }
-];
-
 export const synwoodCatalogues = [
   { id: 1, title: "01. PVC Solid 30mm Door", category: "doors", catName: "Doors & Door Frames", link: "https://drive.google.com/file/d/1xexwyvL5INiMI9GGDQsTyGpvOCf7jBte/view?usp=sharing" },
   { id: 2, title: "02. PVC Foam Sheet Flyer", category: "bars", catName: "Foam Sheets & Construction", link: "https://drive.google.com/file/d/1ViWWY1MBoXIuNSTssXrhikNwvoVu51_e/view?usp=sharing" },
@@ -104,10 +90,10 @@ export const featuredProducts = [
 ];
 
 export const industriesServe = [
-  { id: "textile-luggage", title: "Textile & Luggage", image: "/assets/industries/textile-luggage-hq.webp", link: "/application#app-apparel" },
-  { id: "infrastructure", title: "Infrastructure", image: "/assets/industries/infrastructure-hq.webp", link: "/application#app-automotive" },
-  { id: "construction", title: "Construction", image: "/assets/industries/construction-hq.webp", link: "/application" },
-  { id: "warehousing", title: "Warehousing", image: "/assets/industries/warehousing-hq.webp", link: "/application#app-industrial" },
-  { id: "furniture-interiors", title: "Furniture & Interiors", image: "/assets/industries/furniture-interiors-hq.webp", link: "/application#app-other" },
+  { id: "textile-luggage", title: "Textile & Luggage", image: "/assets/industries/textile-luggage-hq.webp", link: "/application#app-luggage" },
+  { id: "infrastructure", title: "Infrastructure", image: "/assets/industries/infrastructure-hq.webp", link: "/application#app-roofing" },
+  { id: "construction", title: "Construction", image: "/assets/industries/construction-hq.webp", link: "/application#app-exteriors" },
+  { id: "warehousing", title: "Warehousing", image: "/assets/industries/warehousing-hq.webp", link: "/application#app-warehousing" },
+  { id: "furniture-interiors", title: "Furniture & Interiors", image: "/assets/industries/furniture-interiors-hq.webp", link: "/application#app-interiors" },
   { id: "retail-consumer", title: "Retail & Consumer", image: "/assets/industries/retail-consumer-hq.webp", link: "/retail" }
 ];

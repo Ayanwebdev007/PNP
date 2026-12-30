@@ -246,17 +246,17 @@ export default function Navbar({ onOpenEnquiry }) {
             </div>
           </div>
 
-          <span className={`${navLinkClass('/application')} pointer-events-none`}>
+          <Link to="/application" className={navLinkClass('/application')}>
             Application
-          </span>
+          </Link>
 
-          <span className={`${navLinkClass('/certifications')} pointer-events-none`}>
-            Awards
-          </span>
+          <Link to="/media" className={navLinkClass('/media')}>
+            Media
+          </Link>
 
-          <span className={`${navLinkClass('/contact')} pointer-events-none`}>
+          <Link to="/contact" className={navLinkClass('/contact')}>
             Contact
-          </span>
+          </Link>
         </nav>
 
         {/* Action Button & Mobile Toggle */}
@@ -378,9 +378,9 @@ export default function Navbar({ onOpenEnquiry }) {
               </ul>
             )}
           </div>
-          <span className="block py-2.5 px-4 text-slate-800 border-b border-slate-100 rounded-lg pointer-events-none">Application</span>
-          <span className="block py-2.5 px-4 text-slate-800 border-b border-slate-100 rounded-lg pointer-events-none">Certifications & Awards</span>
-          <span className="block py-2.5 px-4 text-slate-800 border-b border-slate-100 rounded-lg pointer-events-none">Contact Us</span>
+          <Link to="/application" className="block py-2.5 px-4 text-slate-800 border-b border-slate-100 rounded-lg">Application</Link>
+          <Link to="/media" className="block py-2.5 px-4 text-slate-800 border-b border-slate-100 rounded-lg">Media</Link>
+          <Link to="/contact" className="block py-2.5 px-4 text-slate-800 border-b border-slate-100 rounded-lg">Contact Us</Link>
         </div>
       )}
     </header>

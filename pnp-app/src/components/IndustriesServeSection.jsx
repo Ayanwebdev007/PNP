@@ -1,10 +1,12 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 const industries = [
   {
     id: "apparel",
+    link: "/application#app-apparel",
     title: "Apparel & Textiles",
     products: [
       { name: "Filament Yarn", brand: "NYTEX" },
@@ -16,6 +18,7 @@ const industries = [
   },
   {
     id: "luggage",
+    link: "/application#app-luggage",
     title: "Luggage & Travel Gear",
     products: [
       { name: "Luggage Fabric", brand: "Aasutex" },
@@ -27,6 +30,7 @@ const industries = [
   },
   {
     id: "construction",
+    link: "/application#app-exteriors",
     title: "Construction & Infra",
     products: [
       { name: "Synthetic Wood", brand: "Synwood" },
@@ -37,6 +41,7 @@ const industries = [
   },
   {
     id: "logistics",
+    link: "/application#app-warehousing",
     title: "Logistics & Warehousing",
     products: [
       { name: "Warehouse Racking", brand: "FNP" },
@@ -47,6 +52,7 @@ const industries = [
   },
   {
     id: "architecture",
+    link: "/application#app-interiors",
     title: "Architecture & Interiors",
     products: [
       { name: "Synthetic Wood", brand: "Synwood" },
@@ -57,6 +63,7 @@ const industries = [
   },
   {
     id: "automotive",
+    link: "/application#app-belts",
     title: "Automotive & Safety",
     products: [
       { name: "Webbings", brand: "FNP" },
@@ -67,6 +74,7 @@ const industries = [
   },
   {
     id: "outdoor",
+    link: "/application#app-luggage",
     title: "Outdoor & Adventure",
     products: [
       { name: "Luggage Fabric", brand: "Aasutex" },
@@ -128,11 +136,12 @@ export default function IndustriesServeSection() {
             transition={{ duration: 0.6, ease: "easeOut", delay: 0.1 }}
           >
             {industries.map((ind, index) => (
-              <div 
+              <Link 
                 key={ind.id}
+                to={ind.link}
                 onMouseEnter={() => setActiveIndex(index)}
-                onClick={() => setActiveIndex(index)}
-                className={`group cursor-pointer py-3 border-b border-slate-100 transition-all duration-300 ${
+                onFocus={() => setActiveIndex(index)}
+                className={`group block py-3 border-b border-slate-100 transition-all duration-300 ${
                   activeIndex === index ? 'pl-6 border-[#ed1c23]' : 'hover:pl-2'
                 }`}
               >
@@ -152,7 +161,7 @@ export default function IndustriesServeSection() {
                     </svg>
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </motion.div>
 
@@ -228,8 +237,9 @@ export default function IndustriesServeSection() {
             <div className="w-[calc(10vw-1rem)] sm:w-[calc(50vw-180px-1rem)] shrink-0"></div>
 
             {industries.map((ind, index) => (
-              <div 
+              <Link 
                 key={ind.id} 
+                to={ind.link}
                 className="w-[80vw] sm:w-[360px] shrink-0 snap-center rounded-3xl relative overflow-hidden h-[420px] sm:h-[460px] shadow-xl border border-slate-100 flex flex-col justify-end bg-white"
               >
                 {/* Background Image */}
@@ -262,7 +272,7 @@ export default function IndustriesServeSection() {
                     ))}
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
             
             {/* End spacer for perfect centering */}
